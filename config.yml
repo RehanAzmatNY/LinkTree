@@ -45,9 +45,9 @@ links:
   - link:
       icon: "fa-solid fa-blog"
       text: "Personal Blog"
-      url: "https://www.google.com"
-      alt: "Rehan's Tech Blog"
-      title: "Rehan's Tech Blog"
+      url: "www.rehanazmat.com"
+      alt: "Rehan's Self-Improvement Blog"
+      title: "Rehan's Self-Improvement Blog"
       target: "_blank"
   - link:
       icon: "fa-brands fa-linkedin"
